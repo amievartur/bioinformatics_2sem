@@ -1,0 +1,7 @@
+INFO Running 6138A,6138K
+INFO 1087 proteins dropped
+INFO 3838 proteins analyzed
+INFO Upper log2FC threshold 1.0, lower log2FC threshold -1.0, -log10FDR threshold 2.8670842263344327
+INFO 77 differentially regulated protein(s)
+INFO Euclidean distance 5.049335900462619, Modified euclidean distance 2.351089587246413, pi1 966.071009949536, pi2 82.09459074124787
+INFO No enrichment analysis

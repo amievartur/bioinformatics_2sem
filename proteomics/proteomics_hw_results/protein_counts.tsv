@@ -1,0 +1,4 @@
+culture	condition	identified_groups	tested_groups	DRG_groups	background_UniProt	DRG_UniProt	background_STRING	DRG_STRING
+5410	A	3984	3056	109	3056	109	3024.0	109.0
+6138	A	4925	3838	77	3838	77	3805.0	76.0
+4466	A	5195	4014	69	4014	69	3981.0	69.0
